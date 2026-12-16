@@ -4,6 +4,7 @@ packages:
   - tooling/*
 allowBuilds:
   esbuild: false
+overrides:
+  crossws: 0.4.17
 patchedDependencies:
-  '@tanstack/devtools': patches/@tanstack__devtools.patch
-  dexie-react-hooks: patches/dexie-react-hooks.patch
+  dexie-react-hooks@4.4.0: patches/dexie-react-hooks@4.4.0.patch

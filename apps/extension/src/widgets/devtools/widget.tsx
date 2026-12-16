@@ -14,6 +14,8 @@ export const devtoolsWidgetOptions = widgetOptions({
             <TanStackDevtools
                 config={{
                     position: "bottom-left",
+                    openSourceUrl: (source) =>
+                        `http://localhost:4573/__tsd/open-source?source=${encodeURIComponent(source)}`,
                 }}
                 plugins={[
                     {

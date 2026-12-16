@@ -10,14 +10,14 @@
         "clean": "git clean -xdf .cache .turbo dist node_modules"
     },
     "devDependencies": {
-        "@eslint/js": "^9.39.2",
+        "@eslint/js": "^9.39.5",
         "@repo/typescript-config": "workspace:*",
-        "@types/node": "^24.13.3",
-        "eslint": "^9.39.2",
+        "@types/node": "^24.19.5",
+        "eslint": "^9.39.5",
         "eslint-plugin-only-warn": "^1.2.1",
         "eslint-plugin-react": "^7.37.5",
         "eslint-plugin-react-hooks": "^7.1.1",
-        "typescript": "~6.0.2",
-        "typescript-eslint": "^8.67.0"
+        "typescript": "~6.0.3",
+        "typescript-eslint": "^8.76.0"
     }
 }

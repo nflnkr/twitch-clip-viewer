@@ -7,7 +7,7 @@ import type { TwitchGame } from "~/model/twitch";
 import { twitchAuthToken } from "@repo/api";
 
 export const getGamesServerFn = createServerFn({ method: "POST" })
-    .inputValidator(
+    .validator(
         z.object({
             gameIds: z.array(z.string()).nonempty(),
         }),
