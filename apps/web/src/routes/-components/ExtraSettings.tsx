@@ -2,9 +2,6 @@ import { reatomComponent } from "@reatom/react";
 import { useLiveQuery } from "dexie-react-hooks";
 import { Settings } from "lucide-react";
 
-import EnFlag from "~/components/EnFlag";
-import { NumberInput } from "~/components/NumberInput";
-import RuFlag from "~/components/RuFlag";
 import { Button } from "@repo/ui/components/ui/button";
 import {
     Dialog,
@@ -14,10 +11,14 @@ import {
     DialogTrigger,
 } from "@repo/ui/components/ui/dialog";
 import { Label } from "@repo/ui/components/ui/label";
+import { cn } from "@repo/ui/lib/utils";
+
+import EnFlag from "~/components/EnFlag";
+import { NumberInput } from "~/components/NumberInput";
+import RuFlag from "~/components/RuFlag";
 import { db } from "~/lib/db";
 import { useLocaleContext, useTranslations } from "~/lib/locale/locales";
 import { autonextBuffer } from "~/lib/store/atoms";
-import { cn } from "@repo/ui/lib/utils";
 
 function ExtraSettingsDialog() {
     const t = useTranslations();

@@ -1,5 +1,6 @@
-import type { TwitchClipMetadata } from "@repo/api";
 import { create } from "zustand";
+
+import type { TwitchClipMetadata } from "@repo/api";
 
 import { orpcClient } from "~/lib/orpc";
 
@@ -33,9 +34,7 @@ export function endFlight(id: string): void {
 
 export function addClip(clip: TwitchClipMetadata): void {
     useClipQueue.setState((state) =>
-        state.clips.some((item) => item.id === clip.id)
-            ? state
-            : { clips: [clip, ...state.clips] },
+        state.clips.some((item) => item.id === clip.id) ? state : { clips: [clip, ...state.clips] },
     );
 }
 

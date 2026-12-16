@@ -33,7 +33,8 @@ export function ClipCard({ clip, selected, onClick }: ClipCardProps) {
                 outline: "1px solid rgba(255, 255, 255, 0.1)",
                 borderRadius: 1.5,
                 overflow: "hidden",
-                transition: "border-color 0.15s ease, background-color 0.15s ease, outline-color 0.15s ease",
+                transition:
+                    "border-color 0.15s ease, background-color 0.15s ease, outline-color 0.15s ease",
                 "&:hover": {
                     borderColor: "#6B4F8A",
                     backgroundColor: "#1F1F23",
@@ -88,7 +89,11 @@ export function ClipCard({ clip, selected, onClick }: ClipCardProps) {
                     >
                         {clip.broadcaster_name}
                     </Typography>
-                    <Typography variant="caption" sx={{ color: "#ADADB8" }} noWrap>
+                    <Typography
+                        variant="caption"
+                        sx={{ color: "#ADADB8" }}
+                        noWrap
+                    >
                         {clip.view_count}
                     </Typography>
                 </Box>

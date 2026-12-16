@@ -1,7 +1,7 @@
 import axios from "axios";
 
-import type { TwitchClipMetadata } from "./twitch-model";
 import { twitchAuthToken } from "./twitch-auth-token";
+import type { TwitchClipMetadata } from "./twitch-model";
 import { twitchUserId } from "./twitch-user-id";
 
 export async function fetchBroadcasterClips({

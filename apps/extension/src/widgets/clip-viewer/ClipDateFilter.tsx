@@ -55,9 +55,7 @@ export function ClipDateFilter({ range, onChange }: ClipDateFilterProps) {
                             color: isActive ? "#EFEFF1" : "#ADADB8",
                             border: 1,
                             borderColor: isActive ? "#5E427E" : "rgba(255, 255, 255, 0.12)",
-                            backgroundColor: isActive
-                                ? "rgba(94, 66, 126, 0.15)"
-                                : "transparent",
+                            backgroundColor: isActive ? "rgba(94, 66, 126, 0.15)" : "transparent",
                             "&:hover": {
                                 borderColor: "#5E427E",
                                 backgroundColor: "rgba(255, 255, 255, 0.06)",

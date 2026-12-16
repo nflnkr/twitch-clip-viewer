@@ -2,9 +2,9 @@ import { createServerFn } from "@tanstack/react-start";
 import axios from "axios";
 import { z } from "zod";
 
-import type { TwitchGame } from "~/model/twitch";
-
 import { twitchAuthToken } from "@repo/api";
+
+import type { TwitchGame } from "~/model/twitch";
 
 export const getGamesServerFn = createServerFn({ method: "POST" })
     .validator(

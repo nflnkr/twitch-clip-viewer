@@ -19,7 +19,10 @@ export function SearchField({ value, onChange }: SearchFieldProps) {
                     input: {
                         startAdornment: (
                             <InputAdornment position="start">
-                                <Search fontSize="small" sx={{ color: "#ADADB8" }} />
+                                <Search
+                                    fontSize="small"
+                                    sx={{ color: "#ADADB8" }}
+                                />
                             </InputAdornment>
                         ),
                         sx: {

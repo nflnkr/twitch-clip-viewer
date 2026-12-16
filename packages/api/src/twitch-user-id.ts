@@ -1,7 +1,7 @@
 import axios from "axios";
 
-import type { TwitchUserMetadata } from "./twitch-model";
 import { twitchAuthToken } from "./twitch-auth-token";
+import type { TwitchUserMetadata } from "./twitch-model";
 
 export class TwitchUserId {
     private getTwitchAuthData: () => Promise<{ authToken: string; clientId: string }>;

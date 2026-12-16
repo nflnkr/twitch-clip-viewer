@@ -5,11 +5,7 @@ import { reactConfig } from "@repo/eslint-config/react";
 
 export default defineConfig(
     {
-        ignores: [
-            ".cache/**",
-            "node_modules/**",
-            "dist/**",
-        ],
+        ignores: [".cache/**", "node_modules/**", "dist/**"],
     },
     baseConfig,
     reactConfig,

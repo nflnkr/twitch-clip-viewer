@@ -3,8 +3,9 @@ import { Check } from "lucide-react";
 import type { ComponentPropsWithRef, ReactNode } from "react";
 
 import { Button } from "@repo/ui/components/ui/button";
-import { smallClipButton } from "~/lib/store/atoms";
 import { cn } from "@repo/ui/lib/utils";
+
+import { smallClipButton } from "~/lib/store/atoms";
 
 type Props = ComponentPropsWithRef<typeof Button> & {
     selected: boolean;

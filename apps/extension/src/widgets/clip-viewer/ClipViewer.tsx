@@ -57,7 +57,11 @@ export function ClipViewer() {
                 />
             )}
             {flights.map((flight) => (
-                <FlyingClip key={flight.id} flight={flight} targetRef={buttonRef} />
+                <FlyingClip
+                    key={flight.id}
+                    flight={flight}
+                    targetRef={buttonRef}
+                />
             ))}
         </>
     );

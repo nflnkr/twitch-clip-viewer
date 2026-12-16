@@ -5,10 +5,11 @@ import { createRootRouteWithContext, HeadContent, Scripts } from "@tanstack/reac
 import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
 import { useState } from "react";
 
+import appCss from "@repo/ui/globals.css?url";
+
 import { createGamesLoader, GamesLoaderContext } from "~/lib/games/query";
 import { getRequestLocale } from "~/lib/locale/api";
 import { LocaleContext, type AppLocale } from "~/lib/locale/locales";
-import appCss from "@repo/ui/globals.css?url";
 
 interface MyRouterContext {
     queryClient: QueryClient;

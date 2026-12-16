@@ -1,5 +1,5 @@
-import { parseClipIdFromUrl, queueClipFromUrl, triggerFlight } from "~/shared/lib/clip-queue";
 import { useClipLinkInterceptor } from "~/shared/lib/clip-link-interceptor";
+import { parseClipIdFromUrl, queueClipFromUrl, triggerFlight } from "~/shared/lib/clip-queue";
 
 export function initClipLinkInterceptor() {
     document.addEventListener(

@@ -1,4 +1,7 @@
-import { ChevronLeft as ChevronLeftIcon, ChevronRight as ChevronRightIcon } from "@mui/icons-material";
+import {
+    ChevronLeft as ChevronLeftIcon,
+    ChevronRight as ChevronRightIcon,
+} from "@mui/icons-material";
 import { GlobalStyles } from "@mui/material";
 import { DayPicker, type ChevronProps } from "react-day-picker";
 
@@ -8,7 +11,12 @@ function Chevron({ orientation, ...props }: ChevronProps) {
     const sx = { fontSize: 16 };
 
     if (orientation === "right") {
-        return <ChevronRightIcon sx={sx} {...props} />;
+        return (
+            <ChevronRightIcon
+                sx={sx}
+                {...props}
+            />
+        );
     }
 
     if (orientation === "down") {
@@ -19,7 +27,12 @@ function Chevron({ orientation, ...props }: ChevronProps) {
         return <ChevronRightIcon sx={{ ...sx, transform: "rotate(-90deg)" }} />;
     }
 
-    return <ChevronLeftIcon sx={sx} {...props} />;
+    return (
+        <ChevronLeftIcon
+            sx={sx}
+            {...props}
+        />
+    );
 }
 
 const CALENDAR_CSS = `

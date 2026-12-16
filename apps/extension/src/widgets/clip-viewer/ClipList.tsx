@@ -1,5 +1,5 @@
-import { useVirtualizer } from "@tanstack/react-virtual";
 import { Box } from "@mui/material";
+import { useVirtualizer } from "@tanstack/react-virtual";
 import { useRef, type UIEvent } from "react";
 
 import type { TwitchClipMetadata } from "@repo/api";

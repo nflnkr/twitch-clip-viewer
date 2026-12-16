@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, PanelLeftClose, Pause, Play } from "lucide-react
 import { motion } from "motion/react";
 
 import { Button } from "@repo/ui/components/ui/button";
+
 import { sidebarOpen } from "~/lib/store/atoms";
 import { autonextEnabled, autonextTimer } from "~/lib/store/autonext";
 

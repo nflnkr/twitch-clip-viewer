@@ -1,7 +1,4 @@
-export {
-    twitchClipMetadataArraySchema,
-    twitchClipMetadataSchema,
-} from "@repo/api";
+export { twitchClipMetadataArraySchema, twitchClipMetadataSchema } from "@repo/api";
 export type { TwitchClipMetadata } from "@repo/api";
 
 export interface TwitchUserMetadata {
