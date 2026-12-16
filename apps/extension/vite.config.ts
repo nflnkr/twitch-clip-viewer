@@ -8,9 +8,12 @@ import { defineConfig } from "vite";
 
 import manifest from "./manifest.config.ts";
 
+const DEV_OUT_DIR = "dist/dev";
+const BUILD_OUT_DIR = "dist/build";
+
 // https://vitejs.dev/config/
 export default defineConfig(({ command }) => {
-    const distDir = "dist";
+    const outDir = command === "serve" ? DEV_OUT_DIR : BUILD_OUT_DIR;
 
     return {
         plugins: [
@@ -51,7 +54,8 @@ export default defineConfig(({ command }) => {
             },
         },
         build: {
-            outDir: distDir,
+            outDir,
+            emptyOutDir: true,
             minify: false,
             sourcemap: false,
             reportCompressedSize: false,

@@ -4,7 +4,7 @@
     "tasks": {
         "build": {
             "dependsOn": ["^build"],
-            "outputs": ["dist/**", ".cache/**"]
+            "outputs": ["dist/build/**", ".cache/**"]
         },
         "dev": {
             "persistent": true
